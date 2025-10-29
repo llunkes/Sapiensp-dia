@@ -4,6 +4,7 @@ import { ArticleToolbar } from './ArticleToolbar';
 import { StudentModeView } from './StudentModeView';
 import { ResearcherModeView } from './ResearcherModeView';
 import { Feedback } from './Feedback';
+import { AdPlaceholder } from './AdPlaceholder';
 
 interface ArticleViewProps {
   article: Article;
@@ -37,6 +38,10 @@ export const ArticleView: React.FC<ArticleViewProps> = ({ article }) => {
         ) : (
           <ResearcherModeView article={article} />
         )}
+      </div>
+
+      <div className="px-6 md:px-8">
+        <AdPlaceholder type="banner" />
       </div>
 
       <div className="p-6 md:p-8 bg-slate-50 dark:bg-sapiens-blue-900/50">

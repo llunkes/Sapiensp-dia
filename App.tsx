@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Header } from './components/Header';
 import { SearchBar } from './components/SearchBar';
-import { ExploreSection } from './components/ExploreSection';
+import { AdPlaceholder } from './components/AdPlaceholder';
 import { ArticleView } from './components/ArticleView';
 import { Footer } from './components/Footer';
 import { useDarkMode } from './hooks/useDarkMode';
@@ -84,7 +84,7 @@ const App: React.FC = () => {
         {currentArticle ? (
           <ArticleView article={currentArticle} />
         ) : (
-          !isLoading && !error && <ExploreSection onSearch={handleSearch} />
+          !isLoading && !error && <AdPlaceholder type="leaderboard" />
         )}
         
       </main>
